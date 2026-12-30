@@ -15,6 +15,6 @@ members = [
 ]
 
 [workspace.dependencies]
-clippy_utils = { git = "https://github.com/rust-lang/rust-clippy", rev = "2dd71153b54873bce06a89b65653f346fb528d13" }
+clippy_utils = { git = "https://github.com/rust-lang/rust-clippy", rev = "57957ea010d3daeff2b66731048131e012b6ef60" }
 dylint_linting = { version = "6.0" }
 dylint_testing = { version = "6.0" }
