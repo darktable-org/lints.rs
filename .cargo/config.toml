@@ -1,3 +1,6 @@
+[registry]
+global-min-publish-age = "7 days"
+
 [build]
 rustflags = ["-Zcrate-attr=feature(default_field_values)", "-Aunused-features"]
 

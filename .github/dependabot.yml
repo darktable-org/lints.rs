@@ -4,3 +4,15 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    cooldown:
+      default-days: 7
+  - package-ecosystem: cargo
+    directory: "/"
+    groups:
+      cargo:
+        patterns:
+          - "*"
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 7

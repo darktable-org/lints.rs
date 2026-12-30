@@ -215,7 +215,6 @@ jobs:
           . "$HOME/.cargo/env"
           cd "${{ env.SRC_DIR }}"
           cargo dylint upgrade
-          cargo update
           git diff -p -U999999 > "${{ github.workspace }}/rustversions.patch"
       - name: Upload rustversions patch
         id: rustversions-patch
